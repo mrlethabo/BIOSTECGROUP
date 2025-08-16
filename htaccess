@@ -1,0 +1,11 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# Check that the requested URL is not a real directory
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Check that the requested URL is not a real file
+RewriteCond %{REQUEST_FILENAME}\.html -f
+
+# Rewrite the URL to use .html files without displaying the extension
+RewriteRule ^(.*)$ $1.html [NC,L]

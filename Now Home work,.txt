@@ -1,0 +1,12 @@
+Now Home work,
+Display the Chips size
+Small = 3
+Medium = 6
+Large = 9
+Then Calculate the discount of 15% if subtotal is greater than R50 IF LESS THAN 50 DONT GIVE DISCOUNT
+LASTLY DISPLAY TOTAL PRICE
+
+We need to use if statements to determine the discount
+
+Continue to add the clear and exit button
+Thank you
